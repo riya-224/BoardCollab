@@ -124,6 +124,7 @@ JWT_SECRET=your_secure_jwt_secret
 ```
 
 Also add your MongoDB connection-string variable using the exact variable name referenced in `server/config/db.js`.
+MONGO_URI=your_mongodb_connection_string
 
 Do not commit your `.env` file or expose database credentials.
 
